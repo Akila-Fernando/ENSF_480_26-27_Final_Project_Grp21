@@ -1,0 +1,177 @@
+<mxfile host="65bd71144e">
+    <diagram id="x7o5ue1flv4-XTZncD9e" name="Page-1">
+        <mxGraphModel dx="1449" dy="814" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="3200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--1" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" value="Boundary" vertex="1">
+                    <mxGeometry height="1176" width="2264" x="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--3" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AdminFlightUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="236" width="160" x="32" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--4" parent="U9bHp0Y8z7m9P1Lg4ME--3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory:&amp;nbsp;&lt;span style=&quot;background-color: transparent;&quot;&gt;AdminGUIFactory&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- body: Body&lt;/div&gt;&lt;div&gt;-&lt;u&gt;FONT: String {leaf&lt;span style=&quot;background-color: transparent;&quot;&gt;}&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--5" parent="U9bHp0Y8z7m9P1Lg4ME--3" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--6" parent="U9bHp0Y8z7m9P1Lg4ME--3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openRoutesUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openNewUI(page:&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;AdminNavigation): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openLoginUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createBanner(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createFooter(): JPanel&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="108" width="160" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--7" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AdminRoutesUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="236" width="160" x="224" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--8" parent="U9bHp0Y8z7m9P1Lg4ME--7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory:&amp;nbsp;&lt;span style=&quot;background-color: transparent;&quot;&gt;AdminGUIFactory&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- body: Body&lt;/div&gt;&lt;div&gt;- &lt;u&gt;FONT: String {leaf&lt;span style=&quot;background-color: transparent;&quot;&gt;}&lt;/span&gt;&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--9" parent="U9bHp0Y8z7m9P1Lg4ME--7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--10" parent="U9bHp0Y8z7m9P1Lg4ME--7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openFlightsUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;AdminNavigation): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openLoginUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createBanner(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;-createFooter(): JPanel&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="108" width="160" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--11" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AdminsUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="248" width="160" x="416" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--12" parent="U9bHp0Y8z7m9P1Lg4ME--11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory: AdminGuiFactory&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- mid: Midsection&lt;/div&gt;&lt;div&gt;- &lt;u&gt;FONT: String {leaf}&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--13" parent="U9bHp0Y8z7m9P1Lg4ME--11" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--14" parent="U9bHp0Y8z7m9P1Lg4ME--11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createBanner(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createFooter(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openRoutesUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openNewUI(page:&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;AdminNavigation): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- openLoginUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="160" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--15" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AdminsUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="144" width="160" x="608" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--16" parent="U9bHp0Y8z7m9P1Lg4ME--15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory: AdminGuiFactory&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- body:Body&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="64" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--17" parent="U9bHp0Y8z7m9P1Lg4ME--15" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--18" parent="U9bHp0Y8z7m9P1Lg4ME--15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="32" width="160" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--19" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=24;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="CustomerReservationUI" vertex="1">
+                    <mxGeometry height="128" width="160" x="608" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--20" parent="U9bHp0Y8z7m9P1Lg4ME--19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory: AdminGuiFactory&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- body:Body&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="64" width="160" y="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--21" parent="U9bHp0Y8z7m9P1Lg4ME--19" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="88" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--22" parent="U9bHp0Y8z7m9P1Lg4ME--19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="32" width="160" y="96" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--23" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AdminAircraftUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="184" width="160" x="800" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--24" parent="U9bHp0Y8z7m9P1Lg4ME--23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory: AdminGuiFactory&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- body: Body&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;- &lt;/span&gt;&lt;u style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(80, 73, 69, 0.6) rgb(29, 32, 33);&quot;&gt;FONT: String {leaf}&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--25" parent="U9bHp0Y8z7m9P1Lg4ME--23" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--26" parent="U9bHp0Y8z7m9P1Lg4ME--23" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ AdminAircraftsUI(user: User)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="56" width="160" y="128" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--27" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AgentCustomerUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="336" width="184" x="992" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--28" parent="U9bHp0Y8z7m9P1Lg4ME--27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;&lt;div&gt;- agent: User {leaf}&lt;/div&gt;&lt;div&gt;- controller: FlightAgentController {leaf}&lt;/div&gt;&lt;div&gt;- factory: FlightAgentGuiFactory {leaf}&lt;/div&gt;&lt;div&gt;- header: Header {leaf}&lt;/div&gt;&lt;div&gt;- table: JTable&lt;/div&gt;&lt;div&gt;- originalCustomers: List&lt;/div&gt;&lt;/div&gt;&lt;div&gt;- &lt;u&gt;FONT: String {leaf}&lt;/u&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="136" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--29" parent="U9bHp0Y8z7m9P1Lg4ME--27" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="176" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--30" parent="U9bHp0Y8z7m9P1Lg4ME--27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ AgentCustomersUl(agent: User)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createCustomersPanel(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- loadCustomers(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- handleAddCustomer(e: ActionEvent): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;handleSaveChanges(e: ActionEvent): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="152" width="184" y="184" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--31" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;AgentFlightScheduleUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="224" width="184" x="1208" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--32" parent="U9bHp0Y8z7m9P1Lg4ME--31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;&lt;u&gt;- FONT: String {leaf}&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- agent: User {leaf}&lt;/div&gt;&lt;div&gt;- controller: FlightAgentController {leaf}&lt;/div&gt;&lt;div&gt;- factory: FlightAgentGuiFactory {leaf}&lt;/div&gt;&lt;div&gt;- header: Header {leaf}&lt;/div&gt;&lt;div&gt;- table: JTable&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--33" parent="U9bHp0Y8z7m9P1Lg4ME--31" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--34" parent="U9bHp0Y8z7m9P1Lg4ME--31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- createSchedulePanel(): JPanel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- loadFlights(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="56" width="184" y="168" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--35" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;LoginUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="208" width="184" x="1424" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--36" parent="U9bHp0Y8z7m9P1Lg4ME--35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- usernameField: JTextField&lt;/div&gt;&lt;div&gt;- passwordField: JPasswordField&lt;/div&gt;&lt;div&gt;- messageLabel: JLabel&lt;/div&gt;&lt;div&gt;- loginButton: JButton&lt;/div&gt;&lt;div&gt;- controller: LoginController&lt;/div&gt;&lt;div&gt;- Time: int=500 {leaf}&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--37" parent="U9bHp0Y8z7m9P1Lg4ME--35" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--38" parent="U9bHp0Y8z7m9P1Lg4ME--35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;-showRegistrationDialog(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="184" y="168" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--39" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=24;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Main" vertex="1">
+                    <mxGeometry height="72" width="160" x="800" y="272" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--40" parent="U9bHp0Y8z7m9P1Lg4ME--39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="8" width="160" y="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--41" parent="U9bHp0Y8z7m9P1Lg4ME--39" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="160" y="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--42" parent="U9bHp0Y8z7m9P1Lg4ME--39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ main(args: String[): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="32" width="160" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--43" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;singleton&amp;gt;&amp;gt;&lt;div&gt;MainFrame&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="128" width="184" x="1632" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--44" parent="U9bHp0Y8z7m9P1Lg4ME--43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="- instance: MainFrame" vertex="1">
+                    <mxGeometry height="24" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--45" parent="U9bHp0Y8z7m9P1Lg4ME--43" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="64" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--46" parent="U9bHp0Y8z7m9P1Lg4ME--43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ showPanel(panel:&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;JPanel): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ showFrame(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="56" width="184" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--51" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;PaymentUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="136" width="184" x="1840" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--52" parent="U9bHp0Y8z7m9P1Lg4ME--51" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- factory: PaymentGuiFactory&lt;/div&gt;&lt;div&gt;- body: Body&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- user: User&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="64" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--53" parent="U9bHp0Y8z7m9P1Lg4ME--51" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--54" parent="U9bHp0Y8z7m9P1Lg4ME--51" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="24" width="184" y="112" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--55" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;boundary&amp;gt;&amp;gt;&lt;div&gt;PromotionNewsUI&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="156" width="184" x="2048" y="72" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--56" parent="U9bHp0Y8z7m9P1Lg4ME--55" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontColor=#000000;" value="&lt;div&gt;- user: User&lt;/div&gt;&lt;div&gt;- factory: UserGuiFactory&lt;/div&gt;&lt;div&gt;- header: Header&lt;/div&gt;&lt;div&gt;- mid: MidSection&lt;/div&gt;&lt;div&gt;- body: Body&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="84" width="184" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--57" parent="U9bHp0Y8z7m9P1Lg4ME--55" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="184" y="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--58" parent="U9bHp0Y8z7m9P1Lg4ME--55" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;- setupUI(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="24" width="184" y="132" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--59" parent="U9bHp0Y8z7m9P1Lg4ME--1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="Utility" vertex="1">
+                    <mxGeometry height="688" width="2216" x="16" y="456" as="geometry"/>
+                </mxCell>
+                <mxCell id="U9bHp0Y8z7m9P1Lg4ME--60" parent="U9bHp0Y8z7m9P1Lg4ME--59" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="" vertex="1">
+                    <mxGeometry height="481.59999999999997" relative="1" width="2216" as="geometry">
+                        <mxPoint y="30" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
