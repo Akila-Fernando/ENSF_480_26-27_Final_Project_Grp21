@@ -10,7 +10,7 @@ public class PromotionController {
     private static boolean shownForSession = false;
 
     // Check whether to show the monthly notification
-    public boolean isPromotionDay() {
+    public boolean isPromotionReleaseDay() {
         return !shownForSession && LocalDate.now().getDayOfMonth() == RELEASE_DAY;
     }
 
