@@ -3,7 +3,6 @@ package control;
 import entity.Aircraft;
 import entity.Flight;
 import entity.Route;
-
 import java.util.ArrayList;
 
 public class AdminController {
@@ -17,10 +16,9 @@ public class AdminController {
         aircraftDAO = new AircraftDAO();
     }
 
-    // Each add/update/delete method returns null if it worked,
-    // or an error message the screen can show to the admin.
+    // each add/update/delete method returns null if it worked, or an error message
 
-    // ---------- Flights ----------
+    // flights 
 
     public ArrayList<Flight> getAllFlights() {
         return flightDAO.getAllFlights();
@@ -50,7 +48,7 @@ public class AdminController {
 
     public String deleteFlight(int flightID) {
         if (!flightDAO.deleteFlight(flightID)) {
-            return "Could not delete flight. It may have reservations.";
+            return "Could not delete flight. It may have reservations!";
         }
         return null;
     }
@@ -74,7 +72,7 @@ public class AdminController {
         return null;
     }
 
-    // ---------- Routes ----------
+    // routes
 
     public ArrayList<Route> getAllRoutes() {
         return routeDAO.getAllRoutes();
@@ -103,7 +101,6 @@ public class AdminController {
     }
 
     public String deleteRoute(int routeID) {
-        // don't leave flights without a route
         for (Flight flight : flightDAO.getAllFlights()) {
             if (flight.getRoute() != null && flight.getRoute().getRouteID() == routeID) {
                 return "This route is used by flight " + flight.getFlightName() + ". Delete or change that flight first.";
@@ -131,7 +128,7 @@ public class AdminController {
         return null;
     }
 
-    // ---------- Aircraft ----------
+    // aircraft 
 
     public ArrayList<Aircraft> getAllAircraft() {
         return aircraftDAO.getAllAircraft();
@@ -160,7 +157,6 @@ public class AdminController {
     }
 
     public String deleteAircraft(int aircraftID) {
-        // don't leave flights without an aircraft
         for (Flight flight : flightDAO.getAllFlights()) {
             if (flight.getAircraft() != null && flight.getAircraft().getAircraftID() == aircraftID) {
                 return "This aircraft is used by flight " + flight.getFlightName() + ". Delete or change that flight first.";
