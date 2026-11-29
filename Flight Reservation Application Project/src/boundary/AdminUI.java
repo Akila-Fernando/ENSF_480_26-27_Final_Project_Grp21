@@ -1,86 +1,50 @@
 package boundary;
 
-import control.AdminController;
+import boundary.utility.AdminGuiFactory;
+import boundary.utility.AdminHeader;
+import boundary.utility.Body;
+import boundary.utility.Header;
+import boundary.utility.MidSection;
+import boundary.utility.UserGuiFactory;
 import entity.User;
 
 import java.awt.BorderLayout;
-import java.awt.Color;
-import java.awt.Font;
-import javax.swing.BorderFactory;
-import javax.swing.JButton;
 import javax.swing.JFrame;
-import javax.swing.JLabel;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
-import javax.swing.JTabbedPane;
 import javax.swing.SwingUtilities;
 
 public class AdminUI extends JPanel {
     private User user;
-    private AdminController controller;
-
-    private FlightsPanel flightsPanel;
-    private RoutesPanel routesPanel;
-    private AircraftPanel aircraftPanel;
+    private UserGuiFactory factory;
+    private Header header;
+    private MidSection midSection;
+    private Body body;
 
     public AdminUI(User user) {
         this.user = user;
-        this.controller = new AdminController();
+        this.factory = new AdminGuiFactory(user);
+
+        this.header = factory.createHeader();
+        this.midSection = factory.createMidSection();
+        this.body = factory.createBody();
+
+        if (header instanceof AdminHeader) {
+            ((AdminHeader) header).setLogoutListener(e -> logout());
+        }
+
         setupUI();
     }
 
     private void setupUI() {
         setLayout(new BorderLayout());
-        add(createHeader(), BorderLayout.NORTH);
 
-        flightsPanel = new FlightsPanel(controller);
-        routesPanel = new RoutesPanel(controller);
-        aircraftPanel = new AircraftPanel(controller);
+        JPanel top = new JPanel(new BorderLayout());
+        top.add(header.createHeader(), BorderLayout.NORTH);
+        top.add(midSection.createMidSection(), BorderLayout.SOUTH);
 
-        JTabbedPane tabs = new JTabbedPane();
-        tabs.addTab("Flights", flightsPanel);
-        tabs.addTab("Routes", routesPanel);
-        tabs.addTab("Aircraft", aircraftPanel);
-
-        // reload the tab when the admin switches to it, so edits in other tabs show up
-        tabs.addChangeListener(e -> {
-            if (tabs.getSelectedIndex() == 0) {
-                flightsPanel.refreshTable();
-            } else if (tabs.getSelectedIndex() == 1) {
-                routesPanel.refreshTable();
-            } else {
-                aircraftPanel.refreshTable();
-            }
-        });
-
-        add(tabs, BorderLayout.CENTER);
-    }
-
-    private JPanel createHeader() {
-        JPanel header = new JPanel(new BorderLayout());
-        header.setBackground(new Color(30, 60, 90));
-        header.setBorder(BorderFactory.createEmptyBorder(15, 20, 15, 20));
-
-        JLabel title = new JLabel("Admin Dashboard");
-        title.setForeground(Color.WHITE);
-        title.setFont(new Font("SansSerif", Font.BOLD, 22));
-
-        JPanel right = new JPanel();
-        right.setOpaque(false);
-
-        JLabel welcome = new JLabel("Welcome, " + user.getFirstName());
-        welcome.setForeground(Color.WHITE);
-        welcome.setFont(new Font("SansSerif", Font.PLAIN, 14));
-
-        JButton logoutButton = new JButton("Log out");
-        logoutButton.addActionListener(e -> logout());
-
-        right.add(welcome);
-        right.add(logoutButton);
-
-        header.add(title, BorderLayout.WEST);
-        header.add(right, BorderLayout.EAST);
-        return header;
+        add(top, BorderLayout.NORTH);
+        add(body.createBody(), BorderLayout.CENTER);
     }
 
     private void logout() {

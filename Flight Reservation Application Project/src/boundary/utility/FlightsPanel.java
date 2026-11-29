@@ -1,4 +1,4 @@
-package boundary;
+package boundary.utility;
 
 import control.AdminController;
 import entity.Aircraft;
