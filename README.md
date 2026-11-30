@@ -28,8 +28,10 @@ The images folder must remain in the same directory as the executable JAR.
 
 ### Agent 
 username: agent_smith
+
 password: agentpass
 
 ### Admin
 username: sys_admin
+
 password: adminpass
