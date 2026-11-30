@@ -1,0 +1,103 @@
+<mxfile host="65bd71144e">
+    <diagram name="ProcessPayment State" id="0">
+        <mxGraphModel dx="418" dy="285" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="init" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="20" width="20" x="490" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="book" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Entering Booking Details&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / enter passenger info + method&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="pay" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Entering Payment Details&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / enter card details or PayPal email&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="valid" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Validating Payment&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / pay(total)&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="rec" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Recording Payment&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / save reservation + payment&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="done" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Payment Completed&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;entry / reservation status = Approved&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="fail" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Payment Failed&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;entry / show &quot;Booking failed&quot; message&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="780" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="canc" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Payment Cancelled&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="40" y="335" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="487" y="880" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="867" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="f3" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="127" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="init" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="book" value="Selected flight + seat">
+                    <mxGeometry relative="1" y="60" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="book" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="pay" value="Info OK">
+                    <mxGeometry relative="1" x="0.0566" y="20" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="book" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="canc" value="Cancel or info not OK">
+                    <mxGeometry relative="1" x="0.2981" y="-34" as="geometry">
+                        <mxPoint x="-1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="pay" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="canc" value="Cancel">
+                    <mxGeometry relative="1" x="0.0433" y="15" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="pay" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="valid" value="OK">
+                    <mxGeometry relative="1" x="0.0566" y="10" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="valid" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="rec" value="start transation (pay() = true)">
+                    <mxGeometry relative="1" x="-0.1321" y="70" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="valid" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="fail" value="pay() = false">
+                    <mxGeometry relative="1" x="-0.058" y="24" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="rec" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="fail" value="&amp;nbsp;rollback()">
+                    <mxGeometry relative="1" x="-0.0485" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="rec" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="done" value="saved">
+                    <mxGeometry relative="1" x="-0.1321" y="20" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="done" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="f1" value="show &quot;Booking Confirmed&quot;">
+                    <mxGeometry relative="1" x="-0.0714" y="70" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="fail" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="f2" value="return to booking screen">
+                    <mxGeometry relative="1" x="-0.1268" y="70" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="canc" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="f3" value="close form">
+                    <mxGeometry relative="1" x="-0.1268" y="30" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

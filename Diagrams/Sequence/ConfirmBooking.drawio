@@ -1,0 +1,171 @@
+<mxfile host="65bd71144e">
+    <diagram id="L_UMAgAZ0CRNAAlM9mkC" name="Page-1">
+        <mxGraphModel dx="555" dy="391" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="AACUxZWyupgLekyWr3SR-1" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-21" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="55" y="560" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Customer" vertex="1">
+                    <mxGeometry height="60" width="30" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-3" parent="1" style="fontStyle=0;html=1;whiteSpace=wrap;" value="BookingUI" vertex="1">
+                    <mxGeometry height="40" width="120" x="220" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-4" parent="1" style="fontStyle=0;html=1;whiteSpace=wrap;" value="BookingController" vertex="1">
+                    <mxGeometry height="40" width="120" x="410" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-5" parent="1" style="fontStyle=0;html=1;whiteSpace=wrap;" value="Database" vertex="1">
+                    <mxGeometry height="40" width="120" x="605" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="AACUxZWyupgLekyWr3SR-13" value="Select Desired Route">
+                    <mxGeometry relative="1" width="80" x="0.0233" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="167.5" y="130"/>
+                        </Array>
+                        <mxPoint x="60" y="130" as="sourcePoint"/>
+                        <mxPoint x="280" y="130" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-10" edge="1" parent="1" source="AACUxZWyupgLekyWr3SR-2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="AACUxZWyupgLekyWr3SR-11" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="55" y="101" as="sourcePoint"/>
+                        <mxPoint x="55" y="780.6936133941474" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="50" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-12" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="AACUxZWyupgLekyWr3SR-13" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="279.5" y="64" as="sourcePoint"/>
+                        <mxPoint x="279.5" y="743.6936133941474" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-6" edge="1" parent="1" source="AACUxZWyupgLekyWr3SR-13" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="oq1hUOITf6Rjza4z8whR-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-7" connectable="0" parent="oq1hUOITf6Rjza4z8whR-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="confirmBooking(bookingID)" vertex="1">
+                    <mxGeometry relative="1" x="-0.2055" y="1" as="geometry">
+                        <mxPoint x="13" y="-9" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="80" width="10" x="275" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-15" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-12" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="469.5" y="60" as="sourcePoint"/>
+                        <mxPoint x="470" y="560" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-17" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-8" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="664.5" y="64" as="sourcePoint"/>
+                        <mxPoint x="665" y="560" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="AACUxZWyupgLekyWr3SR-31" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-16" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="280" y="150" as="sourcePoint"/>
+                        <mxPoint x="280" y="550" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" value="Confirm booking">
+                    <mxGeometry relative="1" width="80" x="0.0233" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="167.5" y="165"/>
+                        </Array>
+                        <mxPoint x="60" y="165" as="sourcePoint"/>
+                        <mxPoint x="275" y="165" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="50" y="155" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-5" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-4" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="469.5" y="60" as="sourcePoint"/>
+                        <mxPoint x="470" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-10" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-4" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="oq1hUOITf6Rjza4z8whR-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-11" connectable="0" parent="oq1hUOITf6Rjza4z8whR-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Update Booking status to &quot;Booked&quot;" vertex="1">
+                    <mxGeometry relative="1" x="0.0199" y="2" as="geometry">
+                        <mxPoint y="-8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="465" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-9" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-8" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="664.5" y="64" as="sourcePoint"/>
+                        <mxPoint x="664.94" y="730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-14" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-8" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-15" connectable="0" parent="oq1hUOITf6Rjza4z8whR-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Update Sucessful" vertex="1">
+                    <mxGeometry relative="1" x="-0.3953" as="geometry">
+                        <mxPoint x="-34" y="-10" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="50" width="10" x="660" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-13" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-4" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-12" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="470" y="230" as="sourcePoint"/>
+                        <mxPoint x="470" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-18" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-12" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-20" connectable="0" parent="oq1hUOITf6Rjza4z8whR-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Confirmed Booking" vertex="1">
+                    <mxGeometry relative="1" x="-0.0478" y="-1" as="geometry">
+                        <mxPoint y="-9" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="465" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-17" edge="1" parent="1" source="AACUxZWyupgLekyWr3SR-13" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-16" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="280" y="210" as="sourcePoint"/>
+                        <mxPoint x="280" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-23" edge="1" parent="1" source="oq1hUOITf6Rjza4z8whR-16" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="oq1hUOITf6Rjza4z8whR-21">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-24" connectable="0" parent="oq1hUOITf6Rjza4z8whR-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Display Booking Confirmation" vertex="1">
+                    <mxGeometry relative="1" x="0.0078" y="1" as="geometry">
+                        <mxPoint y="-11" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="30" width="10" x="275" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-22" edge="1" parent="1" source="AACUxZWyupgLekyWr3SR-11" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;" target="oq1hUOITf6Rjza4z8whR-21" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="55" y="140" as="sourcePoint"/>
+                        <mxPoint x="55" y="780.6936133941474" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="oq1hUOITf6Rjza4z8whR-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="50" y="330" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

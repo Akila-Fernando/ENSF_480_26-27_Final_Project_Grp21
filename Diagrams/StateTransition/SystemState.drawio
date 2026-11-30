@@ -1,0 +1,87 @@
+<mxfile host="65bd71144e">
+    <diagram name="State Transition Diagram: Entire System" id="0">
+        <mxGraphModel dx="379" dy="259" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="580" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="init" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="20" width="20" x="490" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Login Screen&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / enter username, password, role&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Authenticating&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / LoginController.login()&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="cust" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Customer Dashboard&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / search, book, pay, view&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="40" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="agent" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Flight Agent Dashboard&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / manage customers and reservations&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Admin Dashboard&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;do / manage flights, routes, and aircraft&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="760" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="end" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="890" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="init" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="login" value="app started">
+                    <mxGeometry relative="1" x="-0.2" y="30" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="auth" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="login" value="login failed">
+                    <mxGeometry relative="1" x="0.0345" y="-30" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="auth" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="cust" value="Customer">
+                    <mxGeometry relative="1" x="0.4023" y="-22" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="auth" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="agent" value="Agent">
+                    <mxGeometry relative="1" x="0.1176" y="30" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="auth" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="admin" value="Admin">
+                    <mxGeometry relative="1" x="0.0208" y="15" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="cust" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="login" value="Log out&lt;div&gt;&lt;br&gt;&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.0132" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="140" y="122"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="agent" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;entryX=-0.014;entryY=0.771;entryDx=0;entryDy=0;entryPerimeter=0;" target="login" value="Log out">
+                    <mxGeometry relative="1" x="0.0086" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="300" y="502"/>
+                            <mxPoint x="300" y="140"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="admin" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="login" value="Log out&lt;div&gt;&lt;br&gt;&lt;/div&gt;">
+                    <mxGeometry relative="1" x="-0.0789" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="860" y="380"/>
+                            <mxPoint x="860" y="122"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="login" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="end" value="close window">
+                    <mxGeometry relative="1" x="-0.058" y="11" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

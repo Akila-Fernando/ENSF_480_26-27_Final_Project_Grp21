@@ -1,0 +1,93 @@
+<mxfile host="65bd71144e">
+    <diagram id="gjqgXVlpIFPxhZJRo5L1" name="Page-1">
+        <mxGraphModel dx="666" dy="470" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2336" pageHeight="1654" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="K07h736M3KgzX7XDGpk0-1" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=50;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" value="&lt;div&gt;&amp;lt;&amp;lt;package&amp;gt;&amp;gt;&lt;/div&gt;Boundary" vertex="1">
+                    <mxGeometry height="390" width="270" x="850" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-5" parent="K07h736M3KgzX7XDGpk0-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;pre&gt;&lt;code class=&quot;language-plaintext&quot;&gt; + AdminAircraftsUI&lt;br/&gt; + AdminFlightsUI&lt;br/&gt; + AdminRoutesUI&lt;br/&gt; + AdminUI&lt;br/&gt; + AgentCustomersUI&lt;br/&gt; + AgentFlightScheduleUI&lt;br/&gt; + AgentReservationsUI&lt;br/&gt; + BookingUI&lt;br/&gt; + CustomerReservationsUI&lt;br/&gt; + CustomerUI&lt;br/&gt; + FlightAgentUI&lt;br/&gt; + FlightSearchUI&lt;br/&gt; + LoginUI&lt;br/&gt; + Main&lt;br/&gt; + MainFrame&lt;br/&gt; + PaymentUI&lt;br/&gt; + PromotionNewsUI&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+                    <mxGeometry height="300" width="230" x="20" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-3" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=50;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" value="&lt;div&gt;&amp;lt;&amp;lt;package&amp;gt;&amp;gt;&lt;/div&gt;Control" vertex="1">
+                    <mxGeometry height="360" width="330" x="850" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-11" parent="K07h736M3KgzX7XDGpk0-3" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;pre&gt;&lt;code class=&quot;language-plaintext&quot;&gt;+ AircraftDAO&lt;br/&gt;+ BookingController&lt;br/&gt;+ DatabaseManager&lt;br/&gt;+ FlightAgentController&lt;br/&gt;+ FlightController&lt;br/&gt;+ FlightDAO&lt;br/&gt;+ LoginController&lt;br/&gt;+ PaymentController&lt;br/&gt;+ PaymentDAO&lt;br/&gt;+ PromotionController&lt;br/&gt;+ RegistrationController&lt;br/&gt;+ RegistrationDAO&lt;br/&gt;+ ReservationController&lt;br/&gt;+ ReservationDAO&lt;br/&gt;+ RouteController&lt;br/&gt;+ RouteDAO&lt;br/&gt;+ SeatDAO&lt;br/&gt;+ SeatsController&lt;br/&gt;+ UserDAO&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+                    <mxGeometry height="290" width="290" x="20" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-4" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=50;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" value="&lt;div&gt;&amp;lt;&amp;lt;package&amp;gt;&amp;gt;&lt;/div&gt;entity" vertex="1">
+                    <mxGeometry height="280" width="220" x="1230" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-12" parent="K07h736M3KgzX7XDGpk0-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;pre&gt;&lt;code class=&quot;language-plaintext&quot;&gt;      + Aircraft&lt;br/&gt;      + Airline&lt;br/&gt;      + Flight&lt;br/&gt;      + Promotion&lt;br/&gt;      + Reservation&lt;br/&gt;      + Route&lt;br/&gt;      + Seat&lt;br/&gt;      + User&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+                    <mxGeometry height="230" width="180" x="10" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-7" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=50;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;recursiveResize=0;whiteSpace=wrap;" value="&lt;div&gt;&amp;lt;&amp;lt;package&amp;gt;&amp;gt;&lt;/div&gt;boundary.utility" vertex="1">
+                    <mxGeometry height="730" width="620" x="60" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-8" parent="K07h736M3KgzX7XDGpk0-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;pre&gt;&lt;code class=&quot;language-plaintext&quot;&gt;+ AdminBody&lt;br&gt;+ AdminGuiFactory&lt;br&gt;+ AdminHeader&lt;br&gt;+ AdminMidSection&lt;br&gt;+ AlternateRowRenderer&lt;br&gt;+ BackgroundPanel&lt;br&gt;+ BasicFlightBox&lt;br&gt;+ Body &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ BookDecorator&lt;br&gt;+ BookingBody&lt;br&gt;+ BookingGuiFactory&lt;br&gt;+ BookingHeader&lt;br&gt;+ CustomerBody&lt;br&gt;+ CustomerGuiFactory&lt;br&gt;+ CustomerHeader&lt;br&gt;+ CustomerMidSection&lt;br&gt;+ CustomerReservationsBody&lt;br&gt;+ CustomerReservationsGuiFactory&lt;br&gt;+ CustomerReservationsHeader&lt;br&gt;+ CustomerUIBanner&lt;br&gt;+ CustomerUIFooter&lt;br&gt;+ DateTimePickerDialog&lt;br&gt;+ DateValidator&lt;br&gt;+ EditAircraftDialog&lt;br&gt;+ EditFlightDialog&lt;br&gt;+ EditRouteDialog&lt;br&gt;+ EmailValidator&lt;br&gt;+ FlightAgentBody&lt;br&gt;+ FlightAgentGuiFactory&lt;br&gt;+ FlightAgentHeader&lt;br&gt;+ FlightAgentMidSection&lt;br&gt;+ FlightBox &amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;br&gt;+ FlightBoxDecorator &amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;br&gt;+ FlightSearchBody&lt;br&gt;+ FlightSearchGuiFactory&lt;br&gt;+ FlightSearchHeader&lt;br&gt;+ FlightSelectionListener &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ Header &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ InfoDecorator&lt;br&gt;+ IntegerValidator&lt;br&gt;+ LogoDecorator&lt;br&gt;&lt;br&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="640" width="240" x="20" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-10" parent="K07h736M3KgzX7XDGpk0-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;pre&gt;&lt;code class=&quot;language-plaintext&quot;&gt;&lt;br&gt;+ ManageAircraftsPage&lt;br&gt;+ ManageFlightsPage&lt;br&gt;+ ManageRoutesPage&lt;br&gt;+ MidSection &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ NewsBody&lt;br&gt;+ NewsGuiFactory&lt;br&gt;+ NewsHeader&lt;br&gt;+ NewsMidSection&lt;br&gt;+ PanelTable&lt;br&gt;+ PaymentBody&lt;br&gt;+ PaymentGuiFactory&lt;br&gt;+ PaymentHeader&lt;br&gt;+ RoundedButton&lt;br&gt;+ RoundedJComboBox&lt;br&gt;+ RoundedJTextField&lt;br&gt;+ RoundedPanel&lt;br&gt;+ RoundedPasswordField&lt;br&gt;+ RowActionListener &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ SeatMapPanel&lt;br&gt;+ SimpleDocumentListener &amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;+ StatusOverlayDecorator&lt;br&gt;+ UserGuiFactory &amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="380" width="240" x="320" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-13" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-7" style="edgeStyle=none;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=37.5;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=25;entryPerimeter=0;dashed=1;endArrow=none;endFill=0;" target="K07h736M3KgzX7XDGpk0-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-22" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="5" y="-9" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-23" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="85" y="201" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-24" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="5" y="331" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-25" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="395" y="81" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-26" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="505" y="341" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-27" connectable="0" parent="K07h736M3KgzX7XDGpk0-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&amp;lt;&amp;lt;uses&amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry relative="1" x="-0.12" y="1" as="geometry">
+                        <mxPoint x="395" y="251" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-14" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-7" style="edgeStyle=none;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=12.5;exitPerimeter=0;entryX=0.001;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;endArrow=none;endFill=0;" target="K07h736M3KgzX7XDGpk0-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-18" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-7" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1.004;exitY=0.528;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.006;entryY=0.927;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;endArrow=none;endFill=0;" target="K07h736M3KgzX7XDGpk0-4">
+                    <mxGeometry relative="1" x="0.2398" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="750" y="465.4"/>
+                            <mxPoint x="750" y="490"/>
+                            <mxPoint x="1228.7" y="490"/>
+                        </Array>
+                        <mxPoint x="750" y="470" as="sourcePoint"/>
+                        <mxPoint x="1296.2599999999998" y="499.8399999999999" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-19" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-1" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.822;entryY=0.138;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;endArrow=none;endFill=0;" target="K07h736M3KgzX7XDGpk0-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-20" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-4" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=37.5;entryPerimeter=0;endArrow=none;endFill=0;dashed=1;" target="K07h736M3KgzX7XDGpk0-3">
+                    <mxGeometry relative="1" x="0.0017" as="geometry"/>
+                </mxCell>
+                <mxCell id="K07h736M3KgzX7XDGpk0-21" edge="1" parent="1" source="K07h736M3KgzX7XDGpk0-1" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=12.5;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=25;entryPerimeter=0;endArrow=none;endFill=0;dashed=1;" target="K07h736M3KgzX7XDGpk0-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

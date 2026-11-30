@@ -1,0 +1,73 @@
+<mxfile host="65bd71144e">
+    <diagram name="State Transition Diagram: Reservation Object" id="0">
+        <mxGraphModel dx="470" dy="341" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="620" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="init" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="20" width="20" x="490" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="new" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Created&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;entry / new Reservation(...)&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="app" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Approved&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;entry / seat isAvailable = FALSE&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="pen" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" value="&lt;b&gt;Pending&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="780" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="can" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;verticalAlign=top;spacingTop=6;" value="&lt;b&gt;Canceled&lt;/b&gt;&lt;hr size=&quot;1&quot;&gt;&lt;font style=&quot;font-size:10px&quot;&gt;entry / seat isAvailable = TRUE&lt;/font&gt;&lt;br&gt;" vertex="1">
+                    <mxGeometry height="64" width="200" x="400" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="end" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="130" y="119" as="geometry"/>
+                </mxCell>
+                <mxCell id="e0" edge="1" parent="1" source="init" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="new" value="Booking Details OK">
+                    <mxGeometry relative="1" y="50" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="new" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="app" value="pay() = true">
+                    <mxGeometry relative="1" x="-0.3235" y="30" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="new" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="end" value="pay() = false or rollback()">
+                    <mxGeometry relative="1" x="-0.0164" y="-12" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="app" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="app" value="">
+                    <mxGeometry relative="1" x="0.1765" y="14" as="geometry">
+                        <mxPoint x="-4" y="-10" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="550" y="270"/>
+                            <mxPoint x="620" y="270"/>
+                            <mxPoint x="620" y="320"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="app" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="pen" value="Agent edit with status pending">
+                    <mxGeometry relative="1" y="12" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="pen" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="app" value="Agent edit with status approved">
+                    <mxGeometry relative="1" x="0.8889" y="-72" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="app" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="can" value="Cancel or customer deleted">
+                    <mxGeometry relative="1" x="0.1026" y="-70" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="pen" style="endArrow=open;endSize=10;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;" target="can" value="Agent Cancel">
+                    <mxGeometry relative="1" x="-0.0533" y="26" as="geometry">
+                        <mxPoint x="-1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
