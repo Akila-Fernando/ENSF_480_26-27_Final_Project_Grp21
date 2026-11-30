@@ -1,5 +1,6 @@
 package entity;
 
+import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
@@ -34,18 +35,25 @@ public class Airline {
     public String getAirlineCode() {return airlineCode;}
     public String getAirlineName() {return name;}
 
-    // Find flights by route and departure date
+    // Find flights by route and optional departure date
     public List<Flight> searchFlights(String origin, String destination, String date) {
         List<Flight> matches = new ArrayList<>();
+        LocalDate today = LocalDate.now();
 
         for (Flight flight : flights) {
             Route route = flight.getRoute();
 
             if (route != null && flight.getDepartureTime() != null
                     && origin.equalsIgnoreCase(route.getOrigin())
-                    && destination.equalsIgnoreCase(route.getDestination())
-                    && date.equals(flight.getDepartureTime().toLocalDate().format(formatter))) {
-                matches.add(flight);
+                    && destination.equalsIgnoreCase(route.getDestination())) {
+                LocalDate flightDate = flight.getDepartureTime().toLocalDate();
+                boolean dateMatches = date.isEmpty()
+                        ? !flightDate.isBefore(today)
+                        : date.equals(flightDate.format(formatter));
+
+                if (dateMatches) {
+                    matches.add(flight);
+                }
             }
         }
 
