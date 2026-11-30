@@ -64,16 +64,18 @@ public class CustomerBookingUI extends JPanel {
         JComboBox<String> tripType = new JComboBox<>(new String[]{"One-way", "Round Trip"});
         JTextField dateField = new JTextField();
         JTextField returnDateField = new JTextField();
+        dateField.setToolTipText("DD-MM-YYYY, or leave blank");
+        returnDateField.setToolTipText("DD-MM-YYYY, or leave blank");
         returnDateField.setEnabled(false);
         JButton searchButton = new JButton("Search Flights");
-        JLabel status = new JLabel("Choose a route and departure date.");
+        JLabel status = new JLabel("Choose a route. Leave dates blank to see upcoming flights.");
 
         JPanel form = new JPanel(new GridLayout(2, 3, 12, 8));
         form.add(searchField("Trip type", tripType));
         form.add(searchField("From", from));
         form.add(searchField("To", to));
-        form.add(searchField("Departure date (DD-MM-YYYY)", dateField));
-        form.add(searchField("Return date (DD-MM-YYYY)", returnDateField));
+        form.add(searchField("Departure date (optional)", dateField));
+        form.add(searchField("Return date (optional)", returnDateField));
 
         JPanel searchAction = new JPanel(new BorderLayout());
         searchAction.add(searchButton, BorderLayout.SOUTH);
@@ -149,20 +151,21 @@ public class CustomerBookingUI extends JPanel {
                 return;
             }
 
-            if (!DateValidator.validateDate(date)) {
-                status.setText("Enter a valid departure date today or later.");
+            if (!date.isEmpty() && !DateValidator.validateDate(date)) {
+                status.setText("Use DD-MM-YYYY for a departure date today or later.");
                 return;
             }
 
             String returnDate = returnDateField.getText().trim();
             if (roundTripSearch) {
-                if (!DateValidator.validateDate(returnDate)) {
-                    status.setText("Enter a valid return date today or later.");
+                if (!returnDate.isEmpty() && !DateValidator.validateDate(returnDate)) {
+                    status.setText("Use DD-MM-YYYY for a return date today or later.");
                     return;
                 }
 
                 DateTimeFormatter inputDate = DateTimeFormatter.ofPattern("dd-MM-uuuu");
-                if (LocalDate.parse(returnDate, inputDate).isBefore(LocalDate.parse(date, inputDate))) {
+                if (!date.isEmpty() && !returnDate.isEmpty()
+                        && LocalDate.parse(returnDate, inputDate).isBefore(LocalDate.parse(date, inputDate))) {
                     status.setText("The return date must be on or after departure.");
                     return;
                 }
