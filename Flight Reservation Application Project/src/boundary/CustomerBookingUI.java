@@ -15,6 +15,10 @@ import entity.Seat;
 import entity.User;
 
 import java.awt.BorderLayout;
+import java.awt.Dimension;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.RenderingHints;
 import java.awt.FlowLayout;
 import java.awt.GridLayout;
 import java.sql.SQLException;
@@ -26,8 +30,10 @@ import java.util.Map;
 import java.util.List;
 
 import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
 import javax.swing.JButton;
 import javax.swing.JComboBox;
+import javax.swing.JComponent;
 import javax.swing.JLabel;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
@@ -62,21 +68,24 @@ public class CustomerBookingUI extends JPanel {
         JButton searchButton = new JButton("Search Flights");
         JLabel status = new JLabel("Choose a route and departure date.");
 
-        JPanel form = new JPanel(new GridLayout(0, 2, 5, 5));
-        form.add(new JLabel("Trip type"));
-        form.add(tripType);
-        form.add(new JLabel("From"));
-        form.add(from);
-        form.add(new JLabel("To"));
-        form.add(to);
-        form.add(new JLabel("Departure date (DD-MM-YYYY)"));
-        form.add(dateField);
-        form.add(new JLabel("Return date (DD-MM-YYYY)"));
-        form.add(returnDateField);
-        form.add(new JLabel());
-        form.add(searchButton);
+        JPanel form = new JPanel(new GridLayout(2, 3, 12, 8));
+        form.add(searchField("Trip type", tripType));
+        form.add(searchField("From", from));
+        form.add(searchField("To", to));
+        form.add(searchField("Departure date (DD-MM-YYYY)", dateField));
+        form.add(searchField("Return date (DD-MM-YYYY)", returnDateField));
 
-        add(form, BorderLayout.NORTH);
+        JPanel searchAction = new JPanel(new BorderLayout());
+        searchAction.add(searchButton, BorderLayout.SOUTH);
+        form.add(searchAction);
+
+        JPanel top = new JPanel(new BorderLayout(0, 10));
+        ImageIcon banner = new ImageIcon("images/customer-banner.jpg");
+        if (banner.getIconWidth() > 0 && banner.getIconHeight() > 0) {
+            top.add(createBanner(banner), BorderLayout.NORTH);
+        }
+        top.add(form, BorderLayout.CENTER);
+        add(top, BorderLayout.NORTH);
 
         String[] columns = {"Leg", "Flight", "Departure", "Arrival", "Status"};
         DefaultTableModel results = new DefaultTableModel(columns, 0) {
@@ -87,6 +96,7 @@ public class CustomerBookingUI extends JPanel {
         };
 
         JTable table = new JTable(results);
+        table.setRowHeight(26);
         table.setFillsViewportHeight(true);
         add(new JScrollPane(table), BorderLayout.CENTER);
         List<FlightOption> matchingFlights = new ArrayList<>();
@@ -172,6 +182,40 @@ public class CustomerBookingUI extends JPanel {
                     : "Matching flights: " + departures.size());
         });
 
+    }
+
+    private JPanel searchField(String text, JComponent input) {
+        JPanel field = new JPanel(new BorderLayout(0, 3));
+        JLabel label = new JLabel(text);
+        label.setLabelFor(input);
+        field.add(label, BorderLayout.NORTH);
+        field.add(input, BorderLayout.CENTER);
+        return field;
+    }
+
+    // Crop the photo to fit the banner without stretching it
+    private JPanel createBanner(ImageIcon banner) {
+        JPanel panel = new JPanel() {
+            @Override
+            protected void paintComponent(Graphics graphics) {
+                super.paintComponent(graphics);
+
+                double scale = Math.max((double) getWidth() / banner.getIconWidth(),
+                        (double) getHeight() / banner.getIconHeight());
+                int width = (int) Math.ceil(banner.getIconWidth() * scale);
+                int height = (int) Math.ceil(banner.getIconHeight() * scale);
+
+                Graphics2D imageGraphics = (Graphics2D) graphics.create();
+                imageGraphics.setRenderingHint(RenderingHints.KEY_INTERPOLATION,
+                        RenderingHints.VALUE_INTERPOLATION_BILINEAR);
+                imageGraphics.drawImage(banner.getImage(), (getWidth() - width) / 2,
+                        (getHeight() - height) / 2, width, height, this);
+                imageGraphics.dispose();
+            }
+        };
+
+        panel.setPreferredSize(new Dimension(0, 150));
+        return panel;
     }
 
     private void clearSelectedSeats() {

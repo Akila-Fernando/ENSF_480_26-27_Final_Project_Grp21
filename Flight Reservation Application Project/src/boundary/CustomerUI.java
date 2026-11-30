@@ -10,11 +10,13 @@ import java.awt.FlowLayout;
 import java.awt.Font;
 
 import javax.swing.BorderFactory;
+import javax.swing.ImageIcon;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.JTabbedPane;
+import javax.swing.SwingConstants;
 import javax.swing.SwingUtilities;
 
 @SuppressWarnings("serial")
@@ -66,6 +68,12 @@ public class CustomerUI extends JPanel {
         JLabel welcome = new JLabel("Welcome, " + user.getFirstName());
         welcome.setForeground(Color.WHITE);
         welcome.setFont(new Font("SansSerif", Font.PLAIN, 14));
+        ImageIcon airplane = new ImageIcon("images/airplane-icon.png");
+        if (airplane.getIconWidth() > 0) {
+            welcome.setIcon(airplane);
+            welcome.setHorizontalTextPosition(SwingConstants.LEFT);
+            welcome.setIconTextGap(10);
+        }
 
         header.add(title, BorderLayout.WEST);
         header.add(welcome, BorderLayout.EAST);
