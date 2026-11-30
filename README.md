@@ -24,12 +24,12 @@ The application must be launched from the directory containing the JAR and image
 
 The images folder must remain in the same directory as the executable JAR.
 
-### Different logins for different roles: 
+## Different logins for different roles: 
 
-# Agent 
+### Agent 
 username: agent_smith
 password: agentpass
 
-# Admin
+### Admin
 username: sys_admin
 password: adminpass
