@@ -36,7 +36,8 @@ public class LoginUI extends JPanel {
                 roleName = "System Administrator";
             }
             case "FLIGHT_AGENT" -> {
-                return "The flight agent dashboard is pending integration.";
+                dashboard = new FlightAgentUI(user, () -> showLogin(window));
+                roleName = "Flight Agent";
             }
             default -> {
                 return "This account's role is unavailable.";
