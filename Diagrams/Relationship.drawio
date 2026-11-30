@@ -1,0 +1,1272 @@
+<mxfile host="app.diagrams.net">
+    <diagram id="relationships" name="Relationship">
+        <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="2580" pageHeight="1630" background="#FFFFFF">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="class-App" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entry point»&lt;/span&gt;&lt;br&gt;&lt;b&gt;App&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="70" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-LoginUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;LoginUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="310" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-LoginGuiFactory" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;LoginGuiFactory&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="550" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CustomerUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CustomerUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="810" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CustomerGuiFactory" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CustomerGuiFactory&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1050" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1300" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminGuiFactory" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminGuiFactory&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1515" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1785" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentGuiFactory" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentGuiFactory&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2025" y="55" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-UserGuiFactory" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary» · abstract&lt;/span&gt;&lt;br&gt;&lt;b&gt;UserGuiFactory&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1080" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Header" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Header&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1330" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-MidSection" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;MidSection&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1550" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Body" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Body&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1770" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminHeader" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminHeader&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="860" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminMidSection" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminMidSection&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="620" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentHeader" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentHeader&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2050" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentMidSection" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentMidSection&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2290" y="205" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-LoginController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;LoginController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="390" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CustomerBookingUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CustomerBookingUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="800" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CustomerReservationsUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CustomerReservationsUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1040" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-PromotionNewsUI" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PromotionNewsUI&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1280" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminBody" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminBody&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1600" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentBody" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentBody&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1960" y="355" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-DateValidator" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;DateValidator&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="565" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-IntegerValidator" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;IntegerValidator&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="295" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightsPanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightsPanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1130" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-RoutesPanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;RoutesPanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1350" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AircraftPanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AircraftPanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1570" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CustomersPanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CustomersPanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1790" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-ReservationsPanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReservationsPanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2020" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightSchedulePanel" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«boundary»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightSchedulePanel&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2280" y="510" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-LoginDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;LoginDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="340" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-RouteController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;RouteController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="570" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="815" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-BookingController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;BookingController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1050" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-ReservationController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReservationController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1290" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-PromotionController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PromotionController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1530" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AdminController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AdminController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1790" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightAgentController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightAgentController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2190" y="700" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-CreditCardPayment" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;CreditCardPayment&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="55" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-PayPalPayment" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PayPalPayment&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="285" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-PaymentStrategy" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PaymentStrategy&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="520" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-PaymentDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PaymentDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="770" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-SeatsController" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«control»&lt;/span&gt;&lt;br&gt;&lt;b&gt;SeatsController&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1010" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-ReservationDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;ReservationDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1250" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-FlightDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;FlightDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1490" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-RouteDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;RouteDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1730" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-AircraftDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;AircraftDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1970" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-UserDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;UserDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="2210" y="890" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-SeatDAO" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access»&lt;/span&gt;&lt;br&gt;&lt;b&gt;SeatDAO&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1040" y="1080" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-DatabaseManager" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«data access» · singleton&lt;/span&gt;&lt;br&gt;&lt;b&gt;DatabaseManager&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="730" y="1080" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Promotion" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Promotion&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1580" y="1080" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-User" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;User&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="140" y="1300" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Reservation" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Reservation&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="590" y="1300" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Flight" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Flight&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1130" y="1300" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Airline" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity» · singleton&lt;/span&gt;&lt;br&gt;&lt;b&gt;Airline&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1770" y="1300" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Seat" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Seat&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="595" y="1500" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Route" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Route&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1110" y="1500" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="class-Aircraft" value="&lt;span style=&quot;font-size:12px;color:#000000&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Aircraft&lt;/b&gt;" vertex="1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=15;align=center;verticalAlign=middle;">
+                    <mxGeometry x="1490" y="1500" width="194" height="56" as="geometry" />
+                </mxCell>
+                <mxCell id="e0" value="departureSeat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.4896907216494845;entryY=0.0;endArrow=none;" edge="1" parent="1" source="class-Reservation" target="class-Seat">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="690" y="1370" />
+                            <mxPoint x="690" y="1490" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e0-m0" value="0..*" vertex="1" connectable="0" parent="e0" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e0-m1" value="0..1" vertex="1" connectable="0" parent="e0" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1" value="arrivalSeat (return)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.33505154639175255;entryY=0.0;endArrow=none;" edge="1" parent="1" source="class-Reservation" target="class-Seat">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="660" y="1370" />
+                            <mxPoint x="660" y="1490" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1-m0" value="0..*" vertex="1" connectable="0" parent="e1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e1-m1" value="0..1" vertex="1" connectable="0" parent="e1" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2" value="assigned route" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=none;" edge="1" parent="1" source="class-Flight" target="class-Route">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1230" y="1370" />
+                            <mxPoint x="1230" y="1490" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2-m0" value="0..*" vertex="1" connectable="0" parent="e2" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e2-m1" value="0..1" vertex="1" connectable="0" parent="e2" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3" value="account / reservations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.5357142857142857;entryX=0.0;entryY=0.5357142857142857;endArrow=none;" edge="1" parent="1" source="class-User" target="class-Reservation">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="350" y="1330" />
+                            <mxPoint x="580" y="1330" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3-m0" value="1" vertex="1" connectable="0" parent="e3" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e3-m1" value="0..*" vertex="1" connectable="0" parent="e3" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4" value="departureFlight" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.5357142857142857;entryX=0.0;entryY=0.5357142857142857;endArrow=none;" edge="1" parent="1" source="class-Reservation" target="class-Flight">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="800" y="1330" />
+                            <mxPoint x="1120" y="1330" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4-m0" value="0..*" vertex="1" connectable="0" parent="e4" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e4-m1" value="0..1" vertex="1" connectable="0" parent="e4" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5" value="returnFlight" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.35714285714285715;entryX=0.0;entryY=0.35714285714285715;endArrow=none;" edge="1" parent="1" source="class-Reservation" target="class-Flight">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="800" y="1320" />
+                            <mxPoint x="1120" y="1320" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5-m0" value="0..*" vertex="1" connectable="0" parent="e5" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e5-m1" value="0..1" vertex="1" connectable="0" parent="e5" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" value="assigned aircraft" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.0;entryY=0.17857142857142858;endArrow=none;" edge="1" parent="1" source="class-Flight" target="class-Aircraft">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1340" y="1340" />
+                            <mxPoint x="1340" y="1510" />
+                            <mxPoint x="1480" y="1510" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6-m0" value="0..*" vertex="1" connectable="0" parent="e6" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6-m1" value="0..1" vertex="1" connectable="0" parent="e6" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" value="loaded schedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.5357142857142857;entryX=1.0;entryY=0.5357142857142857;endArrow=none;" edge="1" parent="1" source="class-Airline" target="class-Flight">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1760" y="1330" />
+                            <mxPoint x="1340" y="1330" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7-m0" value="0..1" vertex="1" connectable="0" parent="e7" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="-0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7-m1" value="0..*" vertex="1" connectable="0" parent="e7" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8" value="selected strategy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=none;" edge="1" parent="1" source="class-BookingController" target="class-PaymentStrategy">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1090" y="770" />
+                            <mxPoint x="730" y="770" />
+                            <mxPoint x="730" y="900" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e8-m1" value="0..1" vertex="1" connectable="0" parent="e8" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=14;labelBackgroundColor=#FFFFFF;fontColor=#000000;">
+                    <mxGeometry x="0.83" y="-11" relative="1" as="geometry">
+                        <mxPoint as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.36082474226804123;entryY=0.0;endArrow=block;endFill=0;" edge="1" parent="1" source="class-CustomerGuiFactory" target="class-UserGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1150" y="120" />
+                            <mxPoint x="1150" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.23195876288659795;exitY=1.0;entryX=1.0;entryY=0.26785714285714285;endArrow=block;endFill=0;" edge="1" parent="1" source="class-AdminGuiFactory" target="class-UserGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1560" y="120" />
+                            <mxPoint x="1290" y="120" />
+                            <mxPoint x="1290" y="220" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=block;endFill=0;" edge="1" parent="1" source="class-LoginGuiFactory" target="class-UserGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="760" y="100" />
+                            <mxPoint x="760" y="190" />
+                            <mxPoint x="1120" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=0.7731958762886598;entryY=0.0;endArrow=block;endFill=0;" edge="1" parent="1" source="class-FlightAgentGuiFactory" target="class-UserGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2010" y="100" />
+                            <mxPoint x="2010" y="190" />
+                            <mxPoint x="1230" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.5357142857142857;entryX=0.0;entryY=0.5357142857142857;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-PayPalPayment" target="class-PaymentStrategy">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="490" y="920" />
+                            <mxPoint x="510" y="920" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.26785714285714285;entryX=0.20618556701030927;entryY=1.0;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminBody" target="class-Body">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1810" y="370" />
+                            <mxPoint x="1810" y="270" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=0.0;entryX=1.0;entryY=0.8035714285714286;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentBody" target="class-Body">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2000" y="340" />
+                            <mxPoint x="2000" y="250" />
+                            <mxPoint x="1980" y="250" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.17857142857142858;entryX=0.0;entryY=0.17857142857142858;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CreditCardPayment" target="class-PaymentStrategy">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="260" y="900" />
+                            <mxPoint x="260" y="880" />
+                            <mxPoint x="510" y="880" />
+                            <mxPoint x="510" y="900" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.0;entryY=0.8035714285714286;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminHeader" target="class-Header">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1070" y="250" />
+                            <mxPoint x="1070" y="270" />
+                            <mxPoint x="1320" y="270" />
+                            <mxPoint x="1320" y="250" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=1.0;entryY=0.8035714285714286;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentHeader" target="class-Header">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2040" y="250" />
+                            <mxPoint x="2040" y="270" />
+                            <mxPoint x="1540" y="270" />
+                            <mxPoint x="1540" y="250" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=1.0;entryY=0.8035714285714286;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentMidSection" target="class-MidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2280" y="250" />
+                            <mxPoint x="2280" y="280" />
+                            <mxPoint x="1760" y="280" />
+                            <mxPoint x="1760" y="250" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.26785714285714285;entryX=0.0;entryY=0.26785714285714285;endArrow=block;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminMidSection" target="class-MidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="830" y="220" />
+                            <mxPoint x="830" y="180" />
+                            <mxPoint x="1540" y="180" />
+                            <mxPoint x="1540" y="220" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.4896907216494845;exitY=1.0;entryX=0.36082474226804123;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentGuiFactory" target="class-FlightAgentHeader">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2120" y="120" />
+                            <mxPoint x="2120" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.5154639175257731;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminBody" target="class-AircraftPanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1670" y="420" />
+                            <mxPoint x="1670" y="500" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.6185567010309279;exitY=1.0;entryX=0.5154639175257731;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentController" target="class-UserDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2310" y="770" />
+                            <mxPoint x="2310" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=0.0;entryX=0.23195876288659795;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminUI" target="class-AdminGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1450" y="40" />
+                            <mxPoint x="1560" y="40" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentBody" target="class-ReservationsPanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2060" y="420" />
+                            <mxPoint x="2060" y="500" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.36082474226804123;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-SeatsController" target="class-SeatDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1110" y="960" />
+                            <mxPoint x="1110" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.5154639175257731;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationController" target="class-ReservationDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1360" y="770" />
+                            <mxPoint x="1360" y="880" />
+                            <mxPoint x="1350" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.5154639175257731;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-PaymentDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="840" y="960" />
+                            <mxPoint x="840" y="1070" />
+                            <mxPoint x="830" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e29" value="starts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.44642857142857145;entryX=0.0;entryY=0.44642857142857145;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-App" target="class-LoginUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="280" y="80" />
+                            <mxPoint x="300" y="80" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.44642857142857145;entryX=0.0;entryY=0.44642857142857145;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginUI" target="class-LoginGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="80" />
+                            <mxPoint x="540" y="80" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.44642857142857145;entryX=0.0;entryY=0.44642857142857145;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerUI" target="class-CustomerGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1020" y="80" />
+                            <mxPoint x="1040" y="80" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.44642857142857145;entryX=0.0;entryY=0.44642857142857145;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentUI" target="class-FlightAgentGuiFactory">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1990" y="80" />
+                            <mxPoint x="2010" y="80" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e33" value="reserves seats" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.5357142857142857;entryX=1.0;entryY=0.5357142857142857;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationDAO" target="class-SeatsController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1240" y="920" />
+                            <mxPoint x="1220" y="920" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.5357142857142857;entryX=0.0;entryY=0.5357142857142857;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationDAO" target="class-FlightDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1460" y="920" />
+                            <mxPoint x="1480" y="920" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.5357142857142857;entryX=0.0;entryY=0.5357142857142857;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightDAO" target="class-RouteDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1700" y="920" />
+                            <mxPoint x="1720" y="920" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.44642857142857145;entryX=0.0;entryY=0.44642857142857145;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-UserGuiFactory" target="class-Header">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="230" />
+                            <mxPoint x="1320" y="230" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.5154639175257731;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminController" target="class-RouteDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1830" y="770" />
+                            <mxPoint x="1830" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightSchedulePanel" target="class-FlightAgentController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2350" y="580" />
+                            <mxPoint x="2350" y="690" />
+                            <mxPoint x="2340" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerGuiFactory" target="class-CustomerReservationsUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1090" y="120" />
+                            <mxPoint x="1070" y="120" />
+                            <mxPoint x="1070" y="340" />
+                            <mxPoint x="1080" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.5357142857142857;entryX=1.0;entryY=0.5357142857142857;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-SeatDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1030" y="1110" />
+                            <mxPoint x="940" y="1110" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentBody" target="class-CustomersPanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2000" y="420" />
+                            <mxPoint x="2000" y="520" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5154639175257731;exitY=1.0;entryX=0.4896907216494845;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-FlightController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="900" y="420" />
+                            <mxPoint x="900" y="690" />
+                            <mxPoint x="910" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationsPanel" target="class-FlightAgentController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2230" y="550" />
+                            <mxPoint x="2230" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.23195876288659795;exitY=1.0;entryX=0.36082474226804123;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentGuiFactory" target="class-FlightAgentBody">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2070" y="120" />
+                            <mxPoint x="2030" y="120" />
+                            <mxPoint x="2030" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminController" target="class-AircraftDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2000" y="740" />
+                            <mxPoint x="2000" y="880" />
+                            <mxPoint x="2010" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminGuiFactory" target="class-AdminBody">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1720" y="100" />
+                            <mxPoint x="1760" y="100" />
+                            <mxPoint x="1760" y="340" />
+                            <mxPoint x="1750" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e47" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-BookingController" target="class-ReservationDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1260" y="740" />
+                            <mxPoint x="1260" y="880" />
+                            <mxPoint x="1290" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e48" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-DateValidator">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="790" y="400" />
+                            <mxPoint x="770" y="400" />
+                            <mxPoint x="770" y="520" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e49" value="authenticates via" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.6185567010309279;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginController" target="class-LoginDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="510" y="420" />
+                            <mxPoint x="510" y="690" />
+                            <mxPoint x="490" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e50" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminBody" target="class-RoutesPanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1590" y="400" />
+                            <mxPoint x="1560" y="400" />
+                            <mxPoint x="1560" y="520" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AircraftPanel" target="class-AdminController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1780" y="550" />
+                            <mxPoint x="1780" y="710" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e52" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentGuiFactory" target="class-FlightAgentMidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2230" y="100" />
+                            <mxPoint x="2230" y="190" />
+                            <mxPoint x="2330" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-PromotionController" target="class-Promotion">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1680" y="770" />
+                            <mxPoint x="1700" y="770" />
+                            <mxPoint x="1700" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e54" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginGuiFactory" target="class-LoginController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="540" y="100" />
+                            <mxPoint x="540" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e55" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=1.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-UserGuiFactory" target="class-MidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="250" />
+                            <mxPoint x="1290" y="280" />
+                            <mxPoint x="1590" y="280" />
+                            <mxPoint x="1590" y="270" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e56" value="records payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-BookingController" target="class-PaymentDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1040" y="740" />
+                            <mxPoint x="1040" y="880" />
+                            <mxPoint x="920" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e57" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentBody" target="class-FlightSchedulePanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2170" y="400" />
+                            <mxPoint x="2270" y="400" />
+                            <mxPoint x="2270" y="520" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e58" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.17857142857142858;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightDAO" target="class-AircraftDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1700" y="900" />
+                            <mxPoint x="1720" y="900" />
+                            <mxPoint x="1720" y="880" />
+                            <mxPoint x="1960" y="880" />
+                            <mxPoint x="1960" y="900" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e59" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminController" target="class-FlightDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1780" y="740" />
+                            <mxPoint x="1780" y="870" />
+                            <mxPoint x="1640" y="870" />
+                            <mxPoint x="1640" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e60" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.0;entryY=0.8035714285714286;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginUI" target="class-CustomerUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="100" />
+                            <mxPoint x="520" y="120" />
+                            <mxPoint x="800" y="120" />
+                            <mxPoint x="800" y="100" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e61" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerGuiFactory" target="class-PromotionNewsUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1260" y="100" />
+                            <mxPoint x="1260" y="130" />
+                            <mxPoint x="1310" y="130" />
+                            <mxPoint x="1310" y="340" />
+                            <mxPoint x="1320" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e62" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerGuiFactory" target="class-CustomerBookingUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1040" y="100" />
+                            <mxPoint x="1040" y="130" />
+                            <mxPoint x="840" y="130" />
+                            <mxPoint x="840" y="340" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e63" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-RouteController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="840" y="420" />
+                            <mxPoint x="780" y="420" />
+                            <mxPoint x="780" y="710" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e64" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomersPanel" target="class-FlightAgentController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2000" y="550" />
+                            <mxPoint x="2000" y="710" />
+                            <mxPoint x="2180" y="710" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e65" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerReservationsUI" target="class-ReservationController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1190" y="420" />
+                            <mxPoint x="1340" y="420" />
+                            <mxPoint x="1340" y="690" />
+                            <mxPoint x="1330" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e66" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-PromotionNewsUI" target="class-PromotionController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1490" y="400" />
+                            <mxPoint x="1490" y="500" />
+                            <mxPoint x="1560" y="500" />
+                            <mxPoint x="1560" y="690" />
+                            <mxPoint x="1570" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e67" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.8035714285714286;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-BookingController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1010" y="400" />
+                            <mxPoint x="1010" y="690" />
+                            <mxPoint x="1090" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e68" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminBody" target="class-FlightsPanel">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1640" y="420" />
+                            <mxPoint x="1350" y="420" />
+                            <mxPoint x="1350" y="500" />
+                            <mxPoint x="1280" y="500" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-RoutesPanel" target="class-AdminController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1500" y="580" />
+                            <mxPoint x="1830" y="580" />
+                            <mxPoint x="1830" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e70" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.625;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-UserGuiFactory" target="class-Body">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="240" />
+                            <mxPoint x="1320" y="240" />
+                            <mxPoint x="1320" y="170" />
+                            <mxPoint x="1810" y="170" />
+                            <mxPoint x="1810" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e71" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-BookingController" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1120" y="770" />
+                            <mxPoint x="1120" y="870" />
+                            <mxPoint x="980" y="870" />
+                            <mxPoint x="980" y="1090" />
+                            <mxPoint x="940" y="1090" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e72" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.35714285714285715;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="960" />
+                            <mxPoint x="940" y="960" />
+                            <mxPoint x="940" y="1100" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e73" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.625;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-SeatsController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1010" y="390" />
+                            <mxPoint x="1030" y="390" />
+                            <mxPoint x="1030" y="860" />
+                            <mxPoint x="1050" y="860" />
+                            <mxPoint x="1050" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e74" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="490" y="770" />
+                            <mxPoint x="490" y="1090" />
+                            <mxPoint x="720" y="1090" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e75" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightDAO" target="class-Flight">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1530" y="960" />
+                            <mxPoint x="1530" y="1310" />
+                            <mxPoint x="1340" y="1310" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e76" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginDAO" target="class-User">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="380" y="770" />
+                            <mxPoint x="270" y="770" />
+                            <mxPoint x="270" y="1290" />
+                            <mxPoint x="260" y="1290" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e77" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.33505154639175255;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminGuiFactory" target="class-AdminHeader">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1580" y="120" />
+                            <mxPoint x="1580" y="160" />
+                            <mxPoint x="1010" y="160" />
+                            <mxPoint x="1010" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e78" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.36082474226804123;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightsPanel" target="class-AdminController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1280" y="580" />
+                            <mxPoint x="1280" y="680" />
+                            <mxPoint x="1860" y="680" />
+                            <mxPoint x="1860" y="690" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightController" target="class-FlightDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1020" y="740" />
+                            <mxPoint x="1020" y="850" />
+                            <mxPoint x="1480" y="850" />
+                            <mxPoint x="1480" y="900" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e80" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-SeatDAO" target="class-Seat">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1080" y="1150" />
+                            <mxPoint x="1080" y="1510" />
+                            <mxPoint x="800" y="1510" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.35714285714285715;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentController" target="class-FlightDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2230" y="770" />
+                            <mxPoint x="1710" y="770" />
+                            <mxPoint x="1710" y="910" />
+                            <mxPoint x="1700" y="910" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginGuiFactory" target="class-Header">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="700" y="120" />
+                            <mxPoint x="700" y="150" />
+                            <mxPoint x="1370" y="150" />
+                            <mxPoint x="1370" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e83" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1480" y="930" />
+                            <mxPoint x="1480" y="1070" />
+                            <mxPoint x="880" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e84" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.26785714285714285;entryX=0.0;entryY=0.26785714285714285;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginUI" target="class-AdminUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="70" />
+                            <mxPoint x="520" y="40" />
+                            <mxPoint x="1290" y="40" />
+                            <mxPoint x="1290" y="70" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e85" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.23195876288659795;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AdminGuiFactory" target="class-AdminMidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1560" y="120" />
+                            <mxPoint x="1560" y="140" />
+                            <mxPoint x="770" y="140" />
+                            <mxPoint x="770" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e86" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.625;entryX=0.7474226804123711;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-PayPalPayment">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="790" y="390" />
+                            <mxPoint x="790" y="870" />
+                            <mxPoint x="430" y="870" />
+                            <mxPoint x="430" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e87" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-ReservationDAO" target="class-Reservation">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1320" y="960" />
+                            <mxPoint x="1320" y="1290" />
+                            <mxPoint x="740" y="1290" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e88" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AircraftDAO" target="class-Aircraft">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2010" y="960" />
+                            <mxPoint x="2010" y="1510" />
+                            <mxPoint x="1700" y="1510" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e89" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerGuiFactory" target="class-PromotionController">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1200" y="120" />
+                            <mxPoint x="1200" y="170" />
+                            <mxPoint x="1300" y="170" />
+                            <mxPoint x="1300" y="340" />
+                            <mxPoint x="1250" y="340" />
+                            <mxPoint x="1250" y="500" />
+                            <mxPoint x="1120" y="500" />
+                            <mxPoint x="1120" y="670" />
+                            <mxPoint x="1520" y="670" />
+                            <mxPoint x="1520" y="710" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e90" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentController" target="class-ReservationDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2180" y="740" />
+                            <mxPoint x="2180" y="860" />
+                            <mxPoint x="1460" y="860" />
+                            <mxPoint x="1460" y="900" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e91" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.625;entryX=0.36082474226804123;entryY=1.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginGuiFactory" target="class-MidSection">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="760" y="90" />
+                            <mxPoint x="790" y="90" />
+                            <mxPoint x="790" y="170" />
+                            <mxPoint x="850" y="170" />
+                            <mxPoint x="850" y="290" />
+                            <mxPoint x="1620" y="290" />
+                            <mxPoint x="1620" y="270" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e92" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-Reservation">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="870" y="420" />
+                            <mxPoint x="870" y="690" />
+                            <mxPoint x="800" y="690" />
+                            <mxPoint x="800" y="880" />
+                            <mxPoint x="740" y="880" />
+                            <mxPoint x="740" y="1070" />
+                            <mxPoint x="710" y="1070" />
+                            <mxPoint x="710" y="1290" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e93" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-RouteDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1770" y="960" />
+                            <mxPoint x="1770" y="1060" />
+                            <mxPoint x="850" y="1060" />
+                            <mxPoint x="850" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e94" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=1.0;entryY=0.35714285714285715;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-RouteDAO" target="class-Route">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1800" y="960" />
+                            <mxPoint x="1350" y="960" />
+                            <mxPoint x="1350" y="1520" />
+                            <mxPoint x="1320" y="1520" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e95" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.44642857142857145;entryX=0.7474226804123711;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-CreditCardPayment">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="790" y="380" />
+                            <mxPoint x="600" y="380" />
+                            <mxPoint x="600" y="500" />
+                            <mxPoint x="200" y="500" />
+                            <mxPoint x="200" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e96" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.7142857142857143;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-RouteController" target="class-RouteDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="780" y="740" />
+                            <mxPoint x="780" y="840" />
+                            <mxPoint x="1770" y="840" />
+                            <mxPoint x="1770" y="880" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e97" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.26785714285714285;entryX=0.36082474226804123;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginGuiFactory" target="class-Body">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="760" y="70" />
+                            <mxPoint x="760" y="30" />
+                            <mxPoint x="1770" y="30" />
+                            <mxPoint x="1770" y="180" />
+                            <mxPoint x="1840" y="180" />
+                            <mxPoint x="1840" y="190" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e98" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.6185567010309279;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginUI" target="class-User">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="350" y="120" />
+                            <mxPoint x="260" y="120" />
+                            <mxPoint x="260" y="1290" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e99" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=1.0;entryY=0.7142857142857143;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-AircraftDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1960" y="930" />
+                            <mxPoint x="1960" y="1050" />
+                            <mxPoint x="970" y="1050" />
+                            <mxPoint x="970" y="1120" />
+                            <mxPoint x="940" y="1120" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e100" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.625;entryX=0.0;entryY=0.26785714285714285;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-LoginUI" target="class-FlightAgentUI">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="90" />
+                            <mxPoint x="540" y="90" />
+                            <mxPoint x="540" y="20" />
+                            <mxPoint x="1760" y="20" />
+                            <mxPoint x="1760" y="70" />
+                            <mxPoint x="1770" y="70" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e101" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.36082474226804123;exitY=1.0;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightAgentController" target="class-SeatDAO">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2260" y="770" />
+                            <mxPoint x="2260" y="830" />
+                            <mxPoint x="1470" y="830" />
+                            <mxPoint x="1470" y="1090" />
+                            <mxPoint x="1250" y="1090" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e102" value="loads schedule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7474226804123711;exitY=1.0;entryX=0.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-FlightController" target="class-Airline">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="960" y="770" />
+                            <mxPoint x="960" y="860" />
+                            <mxPoint x="1000" y="860" />
+                            <mxPoint x="1000" y="1280" />
+                            <mxPoint x="1760" y="1280" />
+                            <mxPoint x="1760" y="1310" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e103" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.20618556701030927;exitY=1.0;entryX=0.7731958762886598;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-UserDAO" target="class-DatabaseManager">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2250" y="960" />
+                            <mxPoint x="2250" y="1040" />
+                            <mxPoint x="880" y="1040" />
+                            <mxPoint x="880" y="1070" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e104" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.7731958762886598;exitY=1.0;entryX=0.20618556701030927;entryY=0.0;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-CustomerBookingUI" target="class-Airline">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="950" y="420" />
+                            <mxPoint x="950" y="680" />
+                            <mxPoint x="1270" y="680" />
+                            <mxPoint x="1270" y="870" />
+                            <mxPoint x="1240" y="870" />
+                            <mxPoint x="1240" y="1030" />
+                            <mxPoint x="1810" y="1030" />
+                            <mxPoint x="1810" y="1290" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e105" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.7142857142857143;entryX=1.0;entryY=0.17857142857142858;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;" edge="1" parent="1" source="class-UserDAO" target="class-User">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2200" y="930" />
+                            <mxPoint x="2200" y="1270" />
+                            <mxPoint x="350" y="1270" />
+                            <mxPoint x="350" y="1310" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
