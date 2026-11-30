@@ -13,6 +13,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.Map;
+import java.util.List;
 
 public class ReservationDAO {
     private final Connection connection;
@@ -221,6 +222,196 @@ public class ReservationDAO {
         }
     }
 
+
+    // Agent operations use the same connection as customer booking.
+    private final FlightDAO flightDAO = new FlightDAO();
+
+    private void setSeatAvailable(int seatId) throws SQLException {
+        try (PreparedStatement stmt = connection.prepareStatement("UPDATE Seat SET isAvailable = TRUE WHERE seatID = ?")) {
+            stmt.setInt(1, seatId);
+            stmt.executeUpdate();
+        }
+    }
+
+    public boolean cancelReservation(Reservation res) {
+        try { modifyReservation(res, res.getFirstName(), res.getLastName(), res.getDateOfBirth(), "Canceled", null); return true; }
+        catch (SQLException e) { return false; }
+    }
+
+	public List<Reservation> getAllReservations() {
+		List<Reservation> reservations = new ArrayList<>();
+        Map<Integer, Flight> flights = new java.util.HashMap<>();
+        for (Flight f : flightDAO.getAllFlights()) flights.put(f.getFlightID(), f);
+
+		String sql = """
+				    SELECT
+				        r.reservationID,
+				        r.isReturn,
+				        r.checkedIn,
+				        r.status,
+				        r.dateBooked,
+				        r.flightID,
+				        r.passengerFirstName,
+				        r.passengerLastName,
+				        r.passengerDateOfBirth,
+
+				        u.userID, u.firstName AS bookerFirstName, u.lastName AS bookerLastName, u.username,
+
+				        f.flightID, f.flightName, f.departureTime, f.arrivalTime,
+
+				        s1.seatID AS departureSeatID, s1.seatNumber AS departureSeatNumber,
+				  s1.class AS departureSeatClass, s1.price AS departureSeatPrice,
+
+				  s2.seatID AS returnSeatID, s2.seatNumber AS returnSeatNumber,
+				  s2.class AS returnSeatClass, s2.price AS returnSeatPrice
+
+				    FROM Reservation r
+				    JOIN User u ON r.userID = u.userID
+				    JOIN Flight f ON r.flightID = f.flightID
+				    LEFT JOIN Seat s1 ON r.departureSeatID = s1.seatID
+				    LEFT JOIN Seat s2 ON r.returnSeatID = s2.seatID
+				    ORDER BY r.dateBooked DESC
+				""";
+
+		try (PreparedStatement stmt = connection.prepareStatement(sql); ResultSet rs = stmt.executeQuery()) {
+
+			while (rs.next()) {
+
+				// Booker
+				User booker = new User(rs.getInt("userID"), rs.getString("username"), null,
+						rs.getString("bookerFirstName"), rs.getString("bookerLastName"), null, "CUSTOMER");
+
+				// Flight
+				Flight flight = flights.get(rs.getInt("flightID"));
+
+				// Reservation object
+				Reservation reservation = new Reservation(booker, flight, rs.getString("passengerFirstName"),
+						rs.getString("passengerLastName"), rs.getString("passengerDateOfBirth"));
+
+				// Seats
+				// --- Departure seat ---
+				if (rs.getObject("departureSeatID") != null) {
+					Seat seat = new Seat(rs.getInt("departureSeatID"), rs.getString("departureSeatNumber"),
+							rs.getString("departureSeatClass"), rs.getDouble("departureSeatPrice"), false);
+					reservation.setDepartureSeat(seat);
+				}
+
+				// --- Return seat ---
+				if (rs.getObject("returnSeatID") != null) {
+					Seat seat = new Seat(rs.getInt("returnSeatID"), rs.getString("returnSeatNumber"),
+							rs.getString("returnSeatClass"), rs.getDouble("returnSeatPrice"), false);
+					reservation.setReturnSeat(seat);
+				}
+
+				// Metadata
+				reservation.setReservationID(rs.getInt("reservationID"));
+				reservation.setStatus(rs.getString("status"));
+
+				reservation.setDateBooked(rs.getTimestamp("dateBooked").toLocalDateTime());
+
+				if (rs.getBoolean("isReturn")) {
+					reservation.setIsReturn();
+					reservation.setReturnFlight(flight);
+					reservation.setDepartureFlight(null);
+				}
+
+				if (rs.getBoolean("checkedIn")) {
+					reservation.setCheckedIn();
+				}
+
+				reservations.add(reservation);
+			}
+
+		} catch (SQLException e) {
+			throw new IllegalStateException("Could not load reservations", e);
+		}
+
+		return reservations;
+	}
+
+    public void modifyReservation(Reservation r, String first, String last, String dob, String status, Seat selected) throws SQLException {
+        boolean auto = connection.getAutoCommit();
+        if (!auto) throw new SQLException("Another transaction is active.");
+        connection.setAutoCommit(false);
+        try {
+            int flight; Integer old; boolean ret; String previous;
+            try (PreparedStatement q = connection.prepareStatement("SELECT flightID,isReturn,departureSeatID,returnSeatID,status FROM Reservation WHERE reservationID=? FOR UPDATE")) {
+                q.setInt(1,r.getReservationId());
+                try (ResultSet rs=q.executeQuery()) {
+                    if (!rs.next()) throw new SQLException("Reservation not found.");
+                    flight=rs.getInt("flightID"); ret=rs.getBoolean("isReturn"); previous=rs.getString("status");
+                    old=(Integer)rs.getObject(ret?"returnSeatID":"departureSeatID");
+                }
+            }
+            if ("Canceled".equals(previous)) throw new SQLException("Canceled reservations cannot be changed.");
+            boolean cancel="Canceled".equals(status);
+            Integer next=selected==null?old:Integer.valueOf(selected.getSeatId());
+            if (!cancel && !java.util.Objects.equals(old,next)) {
+                try (PreparedStatement q=connection.prepareStatement("UPDATE Seat SET isAvailable=FALSE WHERE seatID=? AND isAvailable=TRUE AND EXISTS (SELECT 1 FROM FlightSeat WHERE flightID=? AND seatID=?)")) {
+                    q.setInt(1,next);q.setInt(2,flight);q.setInt(3,next);
+                    if(q.executeUpdate()!=1) throw new SQLException("Seat is no longer available for this flight.");
+                }
+            }
+            if (old!=null && (cancel || !java.util.Objects.equals(old,next))) setSeatAvailable(old);
+            String col=ret?"returnSeatID":"departureSeatID";
+            try (PreparedStatement q=connection.prepareStatement("UPDATE Reservation SET passengerFirstName=?,passengerLastName=?,passengerDateOfBirth=?,status=?,"+col+"=? WHERE reservationID=?")) {
+                q.setString(1,first);q.setString(2,last);q.setString(3,dob);q.setString(4,status);q.setObject(5,cancel?old:next);q.setInt(6,r.getReservationId());q.executeUpdate();
+            }
+            connection.commit();
+        } catch(SQLException | RuntimeException e) { connection.rollback(); throw e; }
+        finally { connection.setAutoCommit(auto); }
+    }
+
+	public void cancelAllReservationsForUser(int userId) throws SQLException {
+
+        String findSql = """
+            SELECT reservationID, isReturn, departureSeatID, returnSeatID
+            FROM Reservation
+            WHERE userID = ? AND status <> 'Canceled'
+        """;
+
+        String cancelSql = "UPDATE Reservation SET status = 'Canceled' WHERE reservationID = ?";
+
+        connection.setAutoCommit(false);
+
+        try (
+            PreparedStatement findStmt = connection.prepareStatement(findSql);
+            PreparedStatement cancelStmt = connection.prepareStatement(cancelSql)
+        ) {
+            findStmt.setInt(1, userId);
+
+            ResultSet rs = findStmt.executeQuery();
+
+            while (rs.next()) {
+
+                int resId = rs.getInt("reservationID");
+                boolean isReturn = rs.getBoolean("isReturn");
+                Integer depSeat = (Integer) rs.getObject("departureSeatID");
+                Integer retSeat = (Integer) rs.getObject("returnSeatID");
+
+                cancelStmt.setInt(1, resId);
+                cancelStmt.executeUpdate();
+
+                if (!isReturn && depSeat != null) {
+                    setSeatAvailable(depSeat);
+                }
+
+                if (isReturn && retSeat != null) {
+                    setSeatAvailable(retSeat);
+                }
+            }
+
+            connection.commit();
+            System.out.println("All reservations canceled and seats freed for userID=" + userId);
+
+        } catch (SQLException ex) {
+            connection.rollback();
+            System.err.println("Rollback: could not cancel reservations for userID=" + userId);
+            throw ex;
+        } finally {
+            connection.setAutoCommit(true);
+        }
+    } 
+
+
 }
-
-
