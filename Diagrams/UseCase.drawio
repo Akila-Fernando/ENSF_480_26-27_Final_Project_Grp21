@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="XTjGDXXyF13-ghnH2ofi" name="Page-1">
-        <mxGraphModel dx="1275" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+        <mxGraphModel dx="919" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -21,6 +21,9 @@
                 </mxCell>
                 <mxCell id="slK5fkek3zJSTae9sZ8K-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Admin" vertex="1">
                     <mxGeometry height="60" width="30" x="290" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="HsN5xQLZlYzV93HT-RGL-2" edge="1" parent="1" source="slK5fkek3zJSTae9sZ8K-5" style="edgeStyle=none;html=1;exitX=0.75;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="HsN5xQLZlYzV93HT-RGL-1">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="slK5fkek3zJSTae9sZ8K-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Customer" vertex="1">
                     <mxGeometry height="60" width="30" x="290" y="384.5" as="geometry"/>
@@ -164,6 +167,15 @@
                     <mxGeometry relative="1" x="0.7819" as="geometry">
                         <mxPoint x="-46" y="-6" as="offset"/>
                     </mxGeometry>
+                </mxCell>
+                <mxCell id="HsN5xQLZlYzV93HT-RGL-1" parent="1" style="ellipse;html=1;whiteSpace=wrap;" value="Promote Deals" vertex="1">
+                    <mxGeometry height="50" width="140" x="480" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="HsN5xQLZlYzV93HT-RGL-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Clock" vertex="1">
+                    <mxGeometry height="60" width="30" x="900" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="HsN5xQLZlYzV93HT-RGL-4" edge="1" parent="1" source="HsN5xQLZlYzV93HT-RGL-1" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="HsN5xQLZlYzV93HT-RGL-3">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
